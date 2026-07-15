@@ -1,5 +1,5 @@
 # Use the following command to regenerate Python modules
 # flatpak-pip-generator --runtime=org.gnome.Sdk//50 -r requirements.txt
 
-pyotp
-python-gnupg
+pyotp==2.10.0
+python-gnupg==0.5.6
